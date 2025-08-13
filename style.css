@@ -1,0 +1,74 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+.main-container{
+    object-fit: contain;
+    overflow: hidden;
+}
+.navbar{
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+  font-size: 22px; 
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.navbar-nav{
+    align-items: flex-end;
+}
+.navbar p{
+    font-size: 13px;
+}
+
+.navbar-brand img{
+    width:50px;
+    margin:10px;
+}
+.navbar-brand a{
+height: 30px;
+}
+
+.nav-item:hover{
+   background-color: rgb(237, 101, 15);
+}
+.container-fluid-1{
+    background-color: rgb(191, 218, 235);
+}
+.container-fluid-1 h2{
+    text-align: center;
+    padding:20px;
+}
+.carousel-inner{
+    background-color: rgb(232, 208, 178);
+}
+.skills{
+    background-color: rgb(191, 218, 235);
+}
+.testimonial-section{
+    background-color: rgb(191, 218, 235);
+}
+
+.forms{
+    background-color: black;
+    color:beige
+}
+.social_link{
+    align-content:last baseline;
+    background-color: black;
+    font-size: 20px;
+    padding:20px;
+    
+    
+  }
+  .social_link a:hover{
+    box-shadow: 30px 30px 40px rgba(245, 245, 242, 0.5);
+    
+  }
+  .social_link a{
+    text-decoration: none;
+  }
+
+
+
+
